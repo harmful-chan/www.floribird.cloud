@@ -1,10 +1,9 @@
 services:
-  flori-cloud-website:
-    image: ghcr.io/harmful-chan/www.floribird.cloud:v1.0.0
+  web:
+    image: ghcr.io/harmful-chan/floribird-cloud-web:v1.0.0
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: flori-cloud-website
     restart: unless-stopped
     ports:
       - "8084:80"
